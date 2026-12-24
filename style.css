@@ -1,0 +1,368 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif; /* this will be the default for our HTML */
+  font-weight: 500;
+}
+
+body {
+  background-color: #edf1f1;
+  color: #1a234d;
+}
+
+a { /* this is to style the anchor tags */
+  color: #1a234d;
+  font-size: 20px;
+  font-weight: 300; /* you won't see changes here because we haven't created a font-family yet */
+  text-underline-offset: 4px; /* this pushes the underline down a bit */
+  text-decoration-thickness: 1px; /* this makes the underline a bit thinner */
+}
+
+ul {
+  display: flex; /*this styles the unordered list to be a flex container - side to side instead of stacked on top of each other */
+}
+
+li {
+  list-style-type: none; /* this removes the bullet points from the list items */
+  padding-left: 16px; /* this adds some space between the list items */
+}
+
+h1 {
+  font-size: 60px;
+}
+
+img {
+  width: 100%; /* this styles the image to be 100% of the width of its container; I came back and added this after adding the subheader class selector at the bottom */
+}
+
+
+/*
+
+NAV
+
+*/
+
+
+
+nav {
+  height: 60px;
+  display: flex;  /* this styles the nav to be a flex container - side to side instead of stacked on top of each other - this moves the links (list items) to the right */
+  justify-content: space-between; /* this moves the links (list items) to the right */
+  align-items: center; /* this centers the links (list items) vertically */
+  padding: 8px 24px 12px; /* this adds some padding to the nav - with three values, the first value is for the top, the second value is for the left and right, and the third value is for the bottom */
+  background-color: white;
+}
+
+.logo {
+  display: flex; /* this styles the logo to be a flex container - side to side instead of stacked on top of each other */
+  gap: 4px;
+  align-items: center; /* this centers the logo vertically */
+}
+
+.logo__img  /* this class is pasted from the HTML file and is used to style the logo image - the paste is to ensure the class is entered correctly and is not a typo */
+{ 
+  width: 40px;
+  margin-top: 8px;
+}
+
+.logo__text {
+  font-size: 20px;
+  font-weight: 200;
+}
+/*
+
+HEADER
+
+*/
+
+
+
+header {
+  width: 100%; /* this styles the header to be 100% of the width of the viewport */
+  margin: 0 auto; /* this centers the header horizontally */
+}
+
+.row {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex; /* this styles the row to be a flex container - side to side instead of stacked on top of each other */
+  align-items: center; /* this centers the row vertically */
+  justify-content: center; /* this centers the row horizontally */
+  padding-right: 8px;
+}
+
+.row__course {
+  border-left: 1px dashed #cbd5e1;
+}
+
+.course {
+  display: flex;
+  justify-content: start;
+  width: 100%;
+  margin-left: 40px;
+  gap: 20px;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.course__icon {
+  font-size: 80px;
+}
+
+.course__text {
+  padding: 20px;
+}
+
+.course__selection {
+  font-family: "Space Mono", monospace;
+  font-weight: bold;
+  color: #727892;
+  letter-spacing: 0.1px;
+}
+
+.course__title {
+  font-weight: 600;
+  font-size: 44px;
+  margin-left: 32px;
+  letter-spacing: 2px;
+}
+
+.hero {
+  border: 1.5px solid #cbd5e1;
+  border-right: 20px solid #badcee;
+  border-radius: 0 16px 16px 0; /*this styles the border radius of the hero card - the first value is for the top left corner (0), the second value is for the top right corner (16px), the third value is for the bottom right corner (16px), and the fourth value is for the bottom left corner (0) */
+  padding: 40px;
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.1); /*this styles the box shadow of the hero card - the first value is for the horizontal offset (4px), the second value is for the vertical offset (4px), the third value is for the blur radius (10px), and the fourth value is for the color (rgba(0,0,0,0.1)) */
+  width: 100%; /*this styles the hero card to be 100% of the width of the viewport */
+  max-width: 1200px; /*this styles the hero card to be a maximum of 1200px wide */
+  margin: 0 auto; /*this centers the hero card horizontally */
+  margin-bottom: 30px; /*this adds some space between the hero card and the next section */
+  display: flex; /*this styles the hero card to be a flex container - side to side instead of stacked on top of each other */
+  align-items: center; /*this centers the hero card vertically */
+  justify-content: center; /*this centers the hero card horizontally */
+  background-color: #fefefe; /*this styles the background color of the hero card */
+}
+
+.hero__img--wrapper {
+  max-width: 540px; /*this styles the hero image wrapper to be a maximum of 540px wide */
+}
+.hero__description {
+    margin-left: 60px; /*this adds some space between the hero image and the hero description */
+}
+
+.subheader {
+  font-size: 20px;
+  margin: 16px 0 24px 0px; /*this adds some space between the subheader and the next section - the first value is for the top (16px), the second value is for the right (0), the third value is for the bottom (24px), and the fourth value is for the left (0) */
+  font-weight: 400; /*this styles the font weight of the subheader */
+  color: #64748b; /*this styles the color of the subheader */
+}
+
+button {
+  background-color: #c231c2; /* he grabbed the color code from inspecting the button in the Figma file and pasting it here */
+  width: 95%; /*this styles the button to be 95% of the width of its container */
+  color: white; /*this styles the color of the button text */
+  border: none; /*this removes the border of the button */
+  padding: 8px 16px; /*this adds some padding to the button - the first value is for the top and bottom (8px), and the second value is for the left and right (16px) */
+  font-size: 24px; /*this styles the font size of the button text */
+  cursor: pointer; /*this styles the cursor to be a pointer when hovering over the button */
+  border-radius: 10px; /*this styles the border radius of the button */
+  font-family: "Space Mono", monospace; /*this styles the font family of the button text */
+  margin: 0 auto; /*this centers the button horizontally */
+}
+
+/*
+
+ABOUT
+SOCIAL
+
+*/
+
+
+#about,
+#social,
+#contact,
+footer {
+  padding: 24px 0; /*this adds some padding to the top and bottom of the about and social sections - the first value is for the top and bottom (24px), and the second value is for the left and right (0) */
+  width: 100%;
+  max-width: 1200px; /*this styles the about and social sections to be a maximum of 1200px wide */
+  margin: 0 auto; /*this centers the about and social sections horizontally */
+}
+
+.section__card {
+  border: 1.5px dashed #cbd5e1; /*this styles the border of the about and social sections - the first value is for the border width (1.5px), the second value is for the border style (dashed), and the third value is for the border color (#cbd5e1) */
+  padding: 40px 20px; /*this adds some padding to the about and social sections - the first value is for the top and bottom (40px), and the second value is for the left and right (20px) */
+  width: 100%; /*this styles the about and social sections to be 100% of the width of their container */
+  max-width: 1200px; /*this styles the about and social sections to be a maximum of 1200px wide */
+  display: flex; /*this styles the about and social sections to be a flex container - side to side instead of stacked on top of each other */
+  flex-direction: column; /*this styles the about and social sections to be stacked on top of each other instead of side to side */
+  align-items: center;  /*this centers the about and social sections vertically */
+  justify-content: center; /*this centers the about and social sections horizontally */
+  border-radius: 0 16px 16px 0; /*this styles the border radius of the about and social sections - the first value is for the top left corner (0), the second value is for the top right corner (16px), the third value is for the bottom right corner (16px), and the fourth value is for the bottom left corner (0) */
+}
+
+.section__card--about {
+  border-radius: 0 16px 16px 0; /*this styles the border radius of the about section - the first value is for the top left corner (0), the second value is for the top right corner (16px), the third value is for the bottom right corner (16px), and the fourth value is for the bottom left corner (0) */
+  background-color: #ffeaaf; /*this styles the background color of the about section */
+  border-right: 20px solid #badcee; /*this styles the border of the about section - the first value is for the border width (20px), the second value is for the border style (solid), and the third value is for the border color (#badcee) */
+}
+
+.section__card--social {
+  background-color: #badcee; /*this styles the background color of the social section */
+  border-right: 20px solid #ef4810; /*this styles the border of the social section - the first value is for the border width (20px), the second value is for the border style (solid), and the third value is for the border color (#ef4810) */
+}
+  
+.section__description {
+  display: flex;
+  justify-content: center; /*this centers the about and social sections horizontally */
+  align-items: center; /*this centers the about and social sections vertically */
+}
+
+.about__row, .social__row {
+  justify-content: start;
+}
+
+.section__title {
+  margin-bottom: 16px; /*this adds some space between the section title and the next section - the first value is for the top (0), the second value is for the right (0), the third value is for the bottom (16px), and the fourth value is for the left (0) */
+  font-family: "Space Mono", monospace; /*this styles the font family of the section title. Is space mono is not available, it will fall back to a generic monospace font */
+  letter-spacing: 8px; /*this styles the letter spacing of the section title */
+}
+
+.section__img--wrapper {
+  width: 60%; /*this styles the about and social sections to be 60% of the width of their container */
+  padding: 0 24px; /*this adds some padding to the left and right of the about and social sections - the first value is for the top and bottom (0), and the second value is for the left and right (24px) */
+}
+
+.section__description--wrapper {
+  width: 70%; /*this styles the about and social sections to be 70% of the width of their container */
+  padding: 0 24px;
+}
+
+.section__description--para {
+  font-size: 24px; /*this styles the font size of the about and social sections */
+  line-height: 1.5; /*this styles the line height of the about and social sections */
+  margin-bottom: 24px; /*this adds some space between the about and social sections and the next section - the first value is for the top (0), the second value is for the right (0), the third value is for the bottom (24px), and the fourth value is for the left (0) */
+}
+
+/* 
+
+CONTACT 
+
+*/
+
+.section__card--contact {
+  border: 1.5px dashed #c231c2; /*this styles the border of the contact section - the first value is for the border width (1.5px), the second value is for the border style (dashed), and the third value is for the border color (#c231c2) */
+  width: 96%; /*this styles the contact section to be 96% of the width of its container */
+  border-radius: 16px; /*this styles the border radius of the contact section */
+}
+
+form {
+  width: 100%; /*this styles the form to be 100% of the width of its container */
+  max-width: 900px; /*this styles the form to be a maximum of 900px wide */
+  display: flex; /*this styles the form to be a flex container - side to side instead of stacked on top of each other */
+  flex-direction: column; /*this styles the form to be stacked on top of each other */
+  margin: 0 auto; /*this centers the form horizontally */
+  padding: 0 24px; /*this adds some padding to the left and right of the form - the first value is for the top and bottom (0), and the second value is for the left and right (24px) */
+  gap: 12px;
+}
+
+input, textarea {
+  margin-bottom: 24px; /*this adds some space between the input and textarea elements and the next section - the first value is for the top (0), the second value is for the right (0), the third value is for the bottom (24px), and the fourth value is for the left (0) */
+  font-size: 20px; /*this styles the font size of the input and textarea elements */
+  padding: 6px 12px; /*this adds some padding to the input and textarea elements - the first value is for the top and bottom (6px), and the second value is for the left and right (12px) */
+  width: 500px; /*this styles the input and textarea elements to be 500px wide */
+  border-radius: 6px; /*this styles the border radius of the input and textarea elements */
+}
+
+/*
+
+FOOTER
+
+*/
+
+footer {
+  background-color: #badcee; /*this styles the background color of the footer */
+  display: flex; /*this styles the footer to be a flex container - side to side instead of stacked on top of each other */
+  flex-direction: column; /*this styles the footer to be stacked on top of each other */
+  align-items: center; /*this centers the footer vertically */
+  border-top: 1.5px dashed #cbd5e1; /*this styles the border of the footer - the first value is for the border width (1.5px), the second value is for the border style (dashed), and the third value is for the border color (#cbd5e1) */
+  padding: 12px 20px; /*this adds some padding to the footer - the first value is for the top and bottom (12px), and the second value is for the left and right (20px) */
+  border-radius: 20% 20% 0 0; /*this styles the border radius of the footer - the first value is for the top left corner (20%), the second value is for the top right corner (20%), the third value is for the bottom right corner (0), and the fourth value is for the bottom left corner (0) */
+}
+
+.footer__logo {
+  margin-bottom: 8px; /*this adds some space between the footer logo and the next section - the first value is for the top (0), the second value is for the right (0), the third value is for the bottom (8px), and the fourth value is for the left (0) */
+}
+
+.footer__links {
+  margin-bottom: 16px; /*this adds some space between the footer links and the next section - the first value is for the top (0), the second value is for the right (0), the third value is for the bottom (16px), and the fourth value is for the left (0) */
+}
+
+.footer__link {
+  padding: 0 16px; /*this adds some padding to the left and right of the footer links - the first value is for the top and bottom (0), and the second value is for the left and right (16px) */
+}
+
+/* 
+
+RESPONSIVENESS
+
+*/
+
+/*
+
+SMALLER SCREEN
+
+*/
+
+@media (max-width: 1024px) {
+  .section__description--para {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  a {
+    font-size: 16px;
+  }
+  .course {
+    gap: 4px;
+  }
+  .course__title {
+    margin-left: 0;
+    font-size: 40px;
+  }
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero__img--wrapper {
+    max-width: 500px;
+  }
+
+  .hero__description {
+    margin-left: 0;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .section__description {
+    flex-direction: column;
+  }
+
+  .section__description--wrapper {
+    width: 100%;
+  }
+
+  input, textarea {
+    width: 400px;
+  }
+}
+
+
